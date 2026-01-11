@@ -1,0 +1,42 @@
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe.config
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.pdb
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.AssemblyReference.cache
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Form1.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Properties.Resources.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.GenerateResource.cache
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.pdb
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.frmLogin.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.frmRegister.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.frmMain.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.AddBooks.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Dashboard.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.IssueBooks.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.ReturnBooks.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.InquryProcess.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.LoanProcess.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Resevation.resources
+F:\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe.config
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe.config
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.exe
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\bin\Debug\LibraryManagementSystem.pdb
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.AddBooks.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Dashboard.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Form1.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.frmLogin.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.frmMain.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.frmRegister.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.InquryProcess.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.IssueBooks.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.LoanProcess.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Properties.Resources.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.Resevation.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.ReturnBooks.resources
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.pdb
+C:\Users\User\Desktop\Final EXAM\NEW PROJECT\LibraryManagementSystem\LibraryManagementSystem\obj\Debug\LibraryManagementSystem.exe.config

@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\user\\desktop\\final exam\\new project\\librarymanagementsystem\\librarymanagementsystem\\issuebooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\issuebooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\librarymanagementsystem\\inquryprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\inquryprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\librarymanagementsystem\\loanprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\loanprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\librarymanagementsystem\\resevation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\resevation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\librarymanagementsystem\\issuebooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\issuebooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\librarymanagementsystem\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\librarymanagementsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74610C62-635A-408A-8A08-E7CCDA76F62A}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 539,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 8,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T16:36:14.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\App.config",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\App.config",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\App.config",
+              "RelativeToolTip": "LibraryManagementSystem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-02T16:35:51.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IssueBooks.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\IssueBooks.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\IssueBooks.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\IssueBooks.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\IssueBooks.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T15:09:17.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IssueBooks.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\IssueBooks.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\IssueBooks.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\IssueBooks.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem\\IssueBooks.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T15:09:13.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InquryProcess.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\InquryProcess.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\InquryProcess.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\InquryProcess.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem\\InquryProcess.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:39:14.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoanProcess.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\LoanProcess.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\LoanProcess.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\LoanProcess.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem\\LoanProcess.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:39:13.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Resevation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\Resevation.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Resevation.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\Resevation.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem\\Resevation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T10:39:12.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\frmMain.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\frmMain.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Final EXAM\\NEW PROJECT\\LibraryManagementSystem\\LibraryManagementSystem\\frmMain.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T12:29:03.89Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 3,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 58,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
